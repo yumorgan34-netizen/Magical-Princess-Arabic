@@ -59,6 +59,25 @@
 
 > ملفات الحفظ خارج نطاق التعريب تمامًا.
 
+## لقطات من اللعبة
+
+الصور من داخل اللعبة بعد التعريب. اضغط على أي صورة لعرضها بالحجم الكامل.
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/01-main-menu.webp"><img src="docs/screenshots/01-main-menu.webp" width="420"></a><br><sub>القائمة الرئيسية</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/02-story-intro.webp"><img src="docs/screenshots/02-story-intro.webp" width="420"></a><br><sub>بداية القصة والسرد</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/03-dialogue-night.webp"><img src="docs/screenshots/03-dialogue-night.webp" width="420"></a><br><sub>حوار ليلي في الغرفة</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/04-dialogue-lesson.webp"><img src="docs/screenshots/04-dialogue-lesson.webp" width="420"></a><br><sub>حوار الدرس وشريط الحالة</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/05-activity-choice.webp"><img src="docs/screenshots/05-activity-choice.webp" width="420"></a><br><sub>اختيار نشاط اليوم</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/06-dialogue-corine.webp"><img src="docs/screenshots/06-dialogue-corine.webp" width="420"></a><br><sub>حوار مع كورين</sub></td>
+</tr>
+</table>
+
 ## حدود التعريب
 
 - أسماء الأعلام وبعض أسماء الاستوديو تبقى لاتينية عن قصد.
